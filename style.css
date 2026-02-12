@@ -1,0 +1,319 @@
+/* ===== RESET (Tanggal lahat ng default styles ng browser) ===== */
+* {
+    margin: 0; /* Tanggalin lahat ng default margin */
+    padding: 0; /* Tanggalin lahat ng default padding */
+    box-sizing: border-box; /* Isama ang border at padding sa width/height */
+}
+
+/* ===== KATAWAN NG PAGE ===== */
+body {
+    font-family: Arial, sans-serif; /* Gamitin ang Arial na font */
+    background: linear-gradient(to right, #e3f2fd, #ffffff); /* Gradient background mula light blue hanggang puti */
+    text-align: center; /* I-center ang lahat ng text */
+    line-height: 1.6; /* Mas maluwag ang pagitan ng mga linya */
+}
+
+/* ===== NAVIGASYON ===== */
+nav {
+    background-color: #111; /* Dark background para sa nav bar */
+    padding: 15px 0; /* Spacing sa taas at baba */
+}
+
+nav ul {
+    list-style: none; /* Tanggalin ang default bullets */
+}
+
+nav ul li {
+    display: inline-block; /* Gawing horizontal ang list items */
+    margin: 0 25px; /* Spacing sa pagitan ng items */
+}
+
+nav ul li a {
+    color: white; /* Kulay puti ang links */
+    text-decoration: none; /* Tanggalin ang underline */
+    font-size: 16px; /* Laki ng font */
+    font-weight: bold; /* Bold text */
+    transition: 0.3s; /* Smooth transition kapag nag-hover */
+}
+
+nav ul li a:hover {
+    color: #00bcd4; /* Cyan color kapag naka-hover */
+}
+
+/* ===== PANGUNAHING TITULO ===== */
+h1 {
+    margin: 30px 0 15px 0; /* Spacing sa taas at baba ng title */
+    font-size: 32px; /* Malaking font size */
+    color: #333; /* Dark gray na kulay */
+}
+
+/* ===== MGA SEKSIYON (Card Style) ===== */
+section {
+    width: 70%; /* Lapad ng section */
+    margin: 30px auto; /* Centered at may spacing sa taas/baba */
+    background: white; /* White background */
+    padding: 25px; /* Spacing sa loob */
+    border-radius: 15px; /* Rounded corners */
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1); /* Shadow effect */
+    transition: 0.3s; /* Smooth effect kapag nag-hover */
+}
+
+/* ===== MGA LARAWAN ===== */
+section img {
+    display: block; /* Block element para ma-center */
+    margin: 15px auto; /* Centered na may spacing */
+    max-width: 100%; /* Responsive, hindi lalampas sa lapad ng section */
+    height: auto; /* Automatic height */
+    border-radius: 10px; /* Rounded corners */
+    transition: 0.3s; /* Smooth effect kapag nag-hover */
+}
+
+/* ===== MGA TALATA ===== */
+section p {
+    margin-top: 10px; /* Spacing sa taas ng paragraph */
+    font-size: 16px; /* Laki ng font */
+    color: #555; /* Gray na kulay */
+}
+
+/* ===== MGA LISTA (Para sa About Page) ===== */
+section ul {
+    list-style: none; /* Tanggalin ang bullets */
+    margin-top: 10px; /* Spacing sa taas */
+}
+
+section ul li {
+    margin: 8px 0; /* Spacing sa bawat item */
+    font-size: 16px; /* Laki ng font */
+}
+
+/* ===== PAA (Footer, Opsyonal) ===== */
+footer {
+    margin-top: 40px; /* Spacing sa taas ng footer */
+    padding: 15px; /* Spacing sa loob */
+    background: #111; /* Dark background */
+    color: white; /* White text */
+}
+
+/* ===== DISENYONG RESPONSIVE ===== */
+@media (max-width: 768px) {
+    section {
+        width: 90%; /* Mas maliit ang lapad sa mobile/tablet */
+    }
+
+    nav ul li {
+        display: block; /* Gawing vertical ang nav items */
+        margin: 10px 0; /* Spacing sa pagitan ng items */
+    }
+}/* ===== RESET (Tanggal lahat ng default styles ng browser) ===== */
+* {
+    margin: 0; /* Tanggalin lahat ng default margin */
+    padding: 0; /* Tanggalin lahat ng default padding */
+    box-sizing: border-box; /* Isama ang border at padding sa width/height */
+}
+
+/* ===== KATAWAN NG PAGE ===== */
+body {
+    font-family: Arial, sans-serif; /* Gamitin ang Arial na font */
+    background: linear-gradient(to right, #e3f2fd, #ffffff); /* Gradient background mula light blue hanggang puti */
+    text-align: center; /* I-center ang lahat ng text */
+    line-height: 1.6; /* Mas maluwag ang pagitan ng mga linya */
+}
+
+/* ===== NAVIGASYON ===== */
+nav {
+    background-color: #111; /* Dark background para sa nav bar */
+    padding: 15px 0; /* Spacing sa taas at baba */
+}
+
+nav ul {
+    list-style: none; /* Tanggalin ang default bullets */
+}
+
+nav ul li {
+    display: inline-block; /* Gawing horizontal ang list items */
+    margin: 0 25px; /* Spacing sa pagitan ng items */
+}
+
+nav ul li a {
+    color: white; /* Kulay puti ang links */
+    text-decoration: none; /* Tanggalin ang underline */
+    font-size: 16px; /* Laki ng font */
+    font-weight: bold; /* Bold text */
+    transition: 0.3s; /* Smooth transition kapag nag-hover */
+}
+
+nav ul li a:hover {
+    color: #00bcd4; /* Cyan color kapag naka-hover */
+}
+
+/* ===== PANGUNAHING TITULO ===== */
+h1 {
+    margin: 30px 0 15px 0; /* Spacing sa taas at baba ng title */
+    font-size: 32px; /* Malaking font size */
+    color: #333; /* Dark gray na kulay */
+}
+
+/* ===== MGA SEKSIYON (Card Style) ===== */
+section {
+    width: 70%; /* Lapad ng section */
+    margin: 30px auto; /* Centered at may spacing sa taas/baba */
+    background: white; /* White background */
+    padding: 25px; /* Spacing sa loob */
+    border-radius: 15px; /* Rounded corners */
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1); /* Shadow effect */
+    transition: 0.3s; /* Smooth effect kapag nag-hover */
+}
+
+/* ===== MGA LARAWAN ===== */
+section img {
+    display: block; /* Block element para ma-center */
+    margin: 15px auto; /* Centered na may spacing */
+    max-width: 100%; /* Responsive, hindi lalampas sa lapad ng section */
+    height: auto; /* Automatic height */
+    border-radius: 10px; /* Rounded corners */
+    transition: 0.3s; /* Smooth effect kapag nag-hover */
+}
+
+/* ===== MGA TALATA ===== */
+section p {
+    margin-top: 10px; /* Spacing sa taas ng paragraph */
+    font-size: 16px; /* Laki ng font */
+    color: #555; /* Gray na kulay */
+}
+
+/* ===== MGA LISTA (Para sa About Page) ===== */
+section ul {
+    list-style: none; /* Tanggalin ang bullets */
+    margin-top: 10px; /* Spacing sa taas */
+}
+
+section ul li {
+    margin: 8px 0; /* Spacing sa bawat item */
+    font-size: 16px; /* Laki ng font */
+}
+
+/* ===== PAA (Footer, Opsyonal) ===== */
+footer {
+    margin-top: 40px; /* Spacing sa taas ng footer */
+    padding: 15px; /* Spacing sa loob */
+    background: #111; /* Dark background */
+    color: white; /* White text */
+}
+
+/* ===== DISENYONG RESPONSIVE ===== */
+@media (max-width: 768px) {
+    section {
+        width: 90%; /* Mas maliit ang lapad sa mobile/tablet */
+    }
+
+    nav ul li {
+        display: block; /* Gawing vertical ang nav items */
+        margin: 10px 0; /* Spacing sa pagitan ng items */
+    }
+}/* ===== RESET (Tanggal lahat ng default styles ng browser) ===== */
+* {
+    margin: 0; /* Tanggalin lahat ng default margin */
+    padding: 0; /* Tanggalin lahat ng default padding */
+    box-sizing: border-box; /* Isama ang border at padding sa width/height */
+}
+
+/* ===== KATAWAN NG PAGE ===== */
+body {
+    font-family: Arial, sans-serif; /* Gamitin ang Arial na font */
+    background: linear-gradient(to right, #e3f2fd, #ffffff); /* Gradient background mula light blue hanggang puti */
+    text-align: center; /* I-center ang lahat ng text */
+    line-height: 1.6; /* Mas maluwag ang pagitan ng mga linya */
+}
+
+/* ===== NAVIGASYON ===== */
+nav {
+    background-color: #111; /* Dark background para sa nav bar */
+    padding: 15px 0; /* Spacing sa taas at baba */
+}
+
+nav ul {
+    list-style: none; /* Tanggalin ang default bullets */
+}
+
+nav ul li {
+    display: inline-block; /* Gawing horizontal ang list items */
+    margin: 0 25px; /* Spacing sa pagitan ng items */
+}
+
+nav ul li a {
+    color: white; /* Kulay puti ang links */
+    text-decoration: none; /* Tanggalin ang underline */
+    font-size: 16px; /* Laki ng font */
+    font-weight: bold; /* Bold text */
+    transition: 0.3s; /* Smooth transition kapag nag-hover */
+}
+
+nav ul li a:hover {
+    color: #00bcd4; /* Cyan color kapag naka-hover */
+}
+
+/* ===== PANGUNAHING TITULO ===== */
+h1 {
+    margin: 30px 0 15px 0; /* Spacing sa taas at baba ng title */
+    font-size: 32px; /* Malaking font size */
+    color: #333; /* Dark gray na kulay */
+}
+
+/* ===== MGA SEKSIYON (Card Style) ===== */
+section {
+    width: 70%; /* Lapad ng section */
+    margin: 30px auto; /* Centered at may spacing sa taas/baba */
+    background: white; /* White background */
+    padding: 25px; /* Spacing sa loob */
+    border-radius: 15px; /* Rounded corners */
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1); /* Shadow effect */
+    transition: 0.3s; /* Smooth effect kapag nag-hover */
+}
+
+/* ===== MGA LARAWAN ===== */
+section img {
+    display: block; /* Block element para ma-center */
+    margin: 15px auto; /* Centered na may spacing */
+    max-width: 100%; /* Responsive, hindi lalampas sa lapad ng section */
+    height: auto; /* Automatic height */
+    border-radius: 10px; /* Rounded corners */
+    transition: 0.3s; /* Smooth effect kapag nag-hover */
+}
+
+/* ===== MGA TALATA ===== */
+section p {
+    margin-top: 10px; /* Spacing sa taas ng paragraph */
+    font-size: 16px; /* Laki ng font */
+    color: #555; /* Gray na kulay */
+}
+
+/* ===== MGA LISTA (Para sa About Page) ===== */
+section ul {
+    list-style: none; /* Tanggalin ang bullets */
+    margin-top: 10px; /* Spacing sa taas */
+}
+
+section ul li {
+    margin: 8px 0; /* Spacing sa bawat item */
+    font-size: 16px; /* Laki ng font */
+}
+
+/* ===== PAA (Footer, Opsyonal) ===== */
+footer {
+    margin-top: 40px; /* Spacing sa taas ng footer */
+    padding: 15px; /* Spacing sa loob */
+    background: #111; /* Dark background */
+    color: white; /* White text */
+}
+
+/* ===== DISENYONG RESPONSIVE ===== */
+@media (max-width: 768px) {
+    section {
+        width: 90%; /* Mas maliit ang lapad sa mobile/tablet */
+    }
+
+    nav ul li {
+        display: block; /* Gawing vertical ang nav items */
+        margin: 10px 0; /* Spacing sa pagitan ng items */
+    }
+}
